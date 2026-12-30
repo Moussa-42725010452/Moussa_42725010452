@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon portfolio</title>
+    <style>
+        body{
+            background-color: #f0f4f8;
+            color: #222222;
+        }
+
+        header {
+            background-color: #102a43;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #243b53;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        h2 {
+            color: #0077b6;
+            border-bottom: 2px solid #0077b6;
+            padding-bottom: 8px;
+        }
+
+        h3 {
+            color: #334e68;
+        }
+
+        section {
+            background-color: white;
+            padding: 20px;
+            margin: 15px;
+        }
+
+        footer {
+            background-color: #102a43;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a:hover {
+            color:#00b4d8;
+            text-decoration: underline;
+        }
+
+        section {
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+         button {
+            background-color: #0077b6;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+         }
+
+         button{
+            background-color: #023e8a;
+         }
+
+         /* Adaptation aux téléphone et aux tablettes */
+
+         @media screen and (max-width: 768px) {
+            header h1 {
+                font-size: 25px;
+            }
+
+            nav {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            nav a {
+                margin: 8px;
+                font-size: 15px;
+            }
+
+            section {
+                margin: 10px;
+                padding: 15px;
+            }
+
+            img {
+                max-width: 100%;
+                box-sizing: border-box;
+            }
+         }
+
+
+
+
+         /* ===== Animation style super-héros ===== */
+body{
+    overflow-x: hidden;
+    background: radial-gradient(circle at top, #1d2b4f, #070b16 70%) fixed;
+    color: #e8edf5;
+}
+header, footer{
+    background: linear-gradient(135deg, #7a0c12, #0d1630 60%);
+    border-bottom: 4px solid #e0b23c;
+}
+nav{ background: #0d1630; }
+
+header h1{
+    letter-spacing: 3px;
+    background: linear-gradient(100deg, #b8860b 30%, #fff6c8 50%, #b8860b 70%);
+    background-size: 250% 100%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    animation: assembler 1s ease-out both, eclat 3s linear infinite;
+}
+@keyframes assembler{ from{ opacity: 0; transform: scale(2.2); letter-spacing: 20px; } }
+@keyframes eclat{ from{ background-position: 100% 0; } to{ background-position: -150% 0; } }
+
+section{
+    background: #121c36;
+    border: 1px solid #e0b23c;
+    border-left: 8px solid #c8102e;
+    transition: box-shadow .3s;
+}
+section:hover{ box-shadow: 0 0 22px #3fc5ff; }
+section h2{
+    color: #ffd766;
+    border-color: #c8102e;
+    animation: arrivee linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 100%;
+}
+@keyframes arrivee{ from{ opacity: 0; transform: translateX(-60px); } }
+section h3{ color: #7fd6ff; }
+section a{ color: #7fd6ff; }
+section img{ border: 3px solid #e0b23c; transition: transform .3s; }
+section img:hover{ transform: translateY(-8px) scale(1.06); }
+button{ background: #c8102e; }
+
+.coeur{
+    display: block;
+    width: 60px;
+    height: 60px;
+    margin: 15px auto;
+    border-radius: 50%;
+    border: 5px double #9fe8ff;
+    background: radial-gradient(circle, #fff, #3fc5ff 45%, #0d1630 75%);
+    animation: pulsation 1.6s ease-in-out infinite;
+}
+@keyframes pulsation{ 50%{ box-shadow: 0 0 30px 10px #3fc5ff; } }
+
+@media (prefers-reduced-motion: reduce){
+    *{ animation: none !important; transition: none !important; }
+}
+    </style>
+</head>
+<body>
+    <header>
+        <h1>BIENVENUE SUR MON PORTFOLIO</h1>
+        <P>Etudiant en Génie Informatique</P>
+        <span class="coeur" aria-hidden="true"></span>
+            <a href="#accueil">Accueil</a>
+            <a href="#apropos">A Propos</a>
+            <a href="#etudes">Etudes</a>
+            <a href="#competences">Compétences</a>
+            <a href="#projets">Projets</a>
+            <a href="#galerie">Galerie</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <section id="Accueil">
+        <h2>Accueil</h2>
+        <h3>Bienvenue sur mon portfolio personnel!</h3>
+        <p>Découvrez mon parcours, mes compétences et mes Projets.</p>
+    </section>
+
+    <hr>
+
+    <section id="apropos">
+        <h2>A Propos</h2>
+        <h3>Qui suis-je ?</h3>
+        <p>
+            Je m'appelle Moussa Camara. 
+            je suis étudiant en 2ème année de Génie Informatique à l'Université Mercure Internationnale (UMI).
+        </p>
+        <p>
+            Passionné par les nouvelles technologie et l'Informatique, je m'intéresse particulièrement a la programmation, au développement web et aux réseaux Informatique.
+        </p>
+        <p>
+            En dehors de l'Informatique, je minteresse également au Basketball, un sport qui occupe une place importante dans ma vie. Il m'inspire des valeurs telles que la discipline, le travail d'équipe, la persévérance et le dépassement de soi.
+        </p>
+        <p>
+            Mon ambition est de devenir un programeur compétent et de construire une carrière professionelle dans le domaine du développement Informatique et des réseaux.
+        </p>
+    </section>
+
+    <hr>
+
+    <section id="etudes">
+        <h2>Etudes</h2> 
+        <p>Mon parcours académique a commencé par des études secondaires au CSP EMMAUS, où j'ai acquis les connaissances fondamentales qui m'ont permis de poursuivre mes études</p>
+        <h3>Brevet d'études du premier cycle (BEPC)</h3>
+        <p>
+            Année : 2022
+            <br>
+            Etablissement : CSP Emmaus
+        </p>
+        <h3>Baccalauréat</h3>
+        <p>
+            Année : 2025
+            <br>
+            Etablissement : CSP Emmaus
+        </p>
+        <h3>Etudes universitaires</h3>
+        <p>
+            Année : 2025 - 2026
+            <br>
+            Université : Université Mercure Internationnale
+            <br>
+            filière : Génie Informatique
+            <br>
+            Niveau : Licence 1
+        </p>
+        <p>
+            Année : 2026 - Aujourd'hui
+            <br>
+            Université : Université Mercure Internationnale
+            <br>
+            filière : Génie Informatique
+            <br>
+            Niveau : Licence 2
+        </p>
+        <h3>Formations et attestations</h3>
+        <p>
+            En complément de mon parcours académique, j'ai participé à différentes formations et activités de renforcement de compétences qui m'ont permis d'élargir mes connaissances.
+        </p>
+
+        <ul>
+            <li>Lancer et structurer sa PME/Startup.</li>
+            <li>structuration de projet.</li>
+            <li>DeepLearning.AI : Apprendre python avec l'aide de l'IA.</li>
+            <li>Les bases en Indormatique.</li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <section id="competences">
+        <h2>Mes compétences</h2>
+        <p>Dans le cadre de ma formation en Génie Informatique, j'acquiers progressivement des compétences dans le domaines de l'Informatique.</p>
+        <h3>1. Langages de programmation</h3>
+        <ul>
+            <li>python</li>
+            <li>C++</li>
+            <li>HTML</li>
+        </ul>
+
+        <h3>2. Technologies Informatiques</h3>
+        <ul>
+            <li>Développement web</li>
+        </ul>
+
+        <h3>3. Outils Informatiques</h3>
+        <ul>
+            <li>visual studio code</li>
+            <li>code::Blocks</li>
+            <li>Google chrome</li>
+            <li>Microsoft word</li>
+            <li>Microsoft excel</li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <section id="projets">
+        <h2>Mes projets</h2>
+
+        <p>Dans le cadre de mon appprentisage, je m'intéresse a la conception et au développement de solutions Informatiques.</p>
+        <h3>1. Projets réalisés</h3>
+        <ul>
+            <li>Création de pages web en HTML.</li>
+            <li>Exercices de prohgrammation de C++.</li>
+        </ul>
+        <h3>2. Projets en cours de réalisation</h3>
+        <ul>
+            <li>Conception de mon portfolio.</li>
+            <li>Approfondissemment de mes connnaissances en programmation.</li>
+        </ul>
+        <h3>3. Perspectives de projets futurs</h3>
+        <ul>
+            <li>Dévélopper une application de Gestion des étudiants.</li>
+            <li>Créer des applications web dynamiques.</li>
+            <li>Réaliser des projets dans le domaine des réseaux informatiques.</li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <section id="galerie">
+        <h2>Ma galerie</h2>
+
+        <p>Découvrez quelques images qui illustrent mes activités, mes passions et mon parcours.</p>
+
+        <h3>Mes photos personnelles </h3>
+        <img src="image.html/photo1.jpg" alt="photo personnelles" width="200">
+        <img src="image.html/photo2.jpg" alt="photo personnelles" width="200">
+        <img src="image.html/photo3.jpg" alt="photo personnelles" width="200">
+        <img src="image.html/photo4.jpg" alt="photo personnelles" width="200">
+
+        <h3>Ma passion pour le Basketball</h3>
+        <img src="image.html/basket1.jpg" alt="Basketball" width="200">
+        <img src="image.html/basket2.jpg" alt="basket" width="200">
+        <img src="image.html/basket3.jpg" alt="basket" width="150">
+
+        <h3>Ma photo de profit</h3>
+        <img src="image.html/profil.jpg" alt="Mon portrait" width="100">
+    </section>
+
+    <hr>
+
+    <section id="contact">
+        <h2>Me contacter</h2>
+
+        <p>Vous souhaitez me contacter pour un projet ou une information ?</p>
+
+        <h3>Mes coordonnées</h3>
+
+        <p>Email : camara868687@gmail.com</p>
+
+        <p>Téléphone : +224 628 99 00 55</p>
+
+        <h3>Mes reseaux sociaux</h3>
+
+        <ul>
+            <li><a href="https://www.facebook.com/share/1N1bE87Ly8/" target="_blank">Facebook</a></li>
+            <li><a href="https://www.instagram.com/moussacamara0115?hvrq=MTVIYm1yMDhmdmNzeQ==" target="_blank">Instagram </a></li>
+            <li><a href="https://www.linkedin.com" target="_blank">Linkedin</a></li>
+            <li><a href="https://www.tiktok.com/@moussacamara01050" target="_blank">Tiktok</a></li>
+            <li><a href="https://wa.me/224628990055" target="_blank">WhatsApp</a></li>
+        </ul>
+
+        <h3>Envoyez-moi un message</h3>
+        <form>
+            <label>Nom :</label><br>
+            <input type="text" placeholder="Votre Nom"><br><br>
+
+            <label>Email :</label><br>
+            <input type="email" placeholder="Votre adresse email"><br><br>
+
+            <label>Message :</label><br>
+            <textarea rows="5" cols="30" placeholder="Votre message"></textarea><br><br>
+
+            <button type="submit">Envoyer</button>
+        </form>
+    </section>
+
+    <hr>
+
+    <footer>
+        <p> 2026 - Mon portfolio personnel</p>
+        <p>&copy; 2026 - Tous droits reservés.</p>
+    </footer>
+</body>
+</html>
